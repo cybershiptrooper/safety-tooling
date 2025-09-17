@@ -17,6 +17,7 @@ from safetytooling.utils import math_utils
 from .model import InferenceAPIModel
 
 CHAT_COMPLETION_VLLM_MODELS = {
+    "abhayesian/llama-3.3-70b-reward-model-biases-merged": "http://localhost:8000/v1/chat/completions",
     "dummy": "https://pod-port.proxy.runpod.net/v1/chat/completions",
     # Add more chat completion models and their endpoints as needed
 }
